@@ -250,15 +250,15 @@ http://127.0.0.1:8000
 
 ## 👨‍💻 Author
 
-**Fazil Rafiq**
+**Pankhur Mishra**
 
 B.Tech – Computer Science & Engineering
 
 Aspiring AI & Data Science Engineer
 
-LinkedIn: *(Add your LinkedIn Profile)*
+LinkedIn: *linkedin.com/in/pankhur-mishra-621629246*
 
-GitHub: *(Add your GitHub Profile)*
+GitHub: **
 
 ---
 
