@@ -258,7 +258,7 @@ Aspiring AI & Data Science Engineer
 
 LinkedIn: *linkedin.com/in/pankhur-mishra-621629246*
 
-GitHub: **
+GitHub: *https://github.com/Pankhur17*
 
 ---
 
