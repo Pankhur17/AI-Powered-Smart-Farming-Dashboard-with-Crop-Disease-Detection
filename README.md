@@ -256,7 +256,7 @@ B.Tech – Computer Science & Engineering
 
 Aspiring AI & Data Science Engineer
 
-LinkedIn: *linkedin.com/in/pankhur-mishra-621629246*
+LinkedIn: *https://linkedin.com/in/pankhur-mishra-621629246*
 
 GitHub: *https://github.com/Pankhur17*
 
